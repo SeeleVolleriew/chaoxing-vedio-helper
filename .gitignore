@@ -1,0 +1,5 @@
+*.docx
+*.pdf
+*.png
+*.bat
+.claude/
