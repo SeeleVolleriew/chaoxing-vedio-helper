@@ -1,6 +1,10 @@
 # 超星视频助手 - 使用说明
 
-## 安装
+## 一键安装
+
+[点击安装](https://github.com/SeeleVolleriew/chaoxing-vedio-helper/raw/master/chaoxing-video-helper.user.js)
+
+## 手动安装
 
 1. 浏览器安装 **Tampermonkey（篡改猴）** 扩展
 2. 点击 Tampermonkey 图标 → **添加新脚本**
